@@ -5,10 +5,6 @@
 ## Student: Krittika Katoch ·  Platform: iOS
 Figma design file: https://www.figma.com/design/OuUZtLqCViMuWkEomARSGy/ux-project-krittikakatoch?node-id=0-1&t=jz91gcvSK0sVnLmo-1
 
-## Mind Map
-
-![WANDR Mind Map](images/mindmap.png)
-
 FigJam research board: https://www.figma.com/board/NJVKAvnNzIHz0pElNSdfKN/ux-research-krittikakatoch?node-id=0-1&t=LwnCVhmM3h8fWOz0-1
 
 ### The idea in one sentence
