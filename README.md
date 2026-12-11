@@ -1,5 +1,5 @@
 ## UX Project
-### Ux Studides Project for METU...
+### Ux Studides Project for METU.
 ### WANDR: helps students and young adults discover interesting local events and activities that match their interests and make the most of their free time.
 
 ## Student: Krittika Katoch ·  Platform: iOS
