@@ -17,3 +17,5 @@ WANDR helps students and young adults to discover local events and activities th
 ### Status
 - Step 1 · Idea and references 
 - Step 2 · Benchmark and interviews 
+- Step 3 · Insights, persona, journey map, problem 
+- Step 4 · Concept, sitemap, user flow, wireframes 
